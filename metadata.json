@@ -1,0 +1,8 @@
+{
+  "name": "portfolio v2",
+  "description": "Selected creative work and case studies that solve real business problems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
